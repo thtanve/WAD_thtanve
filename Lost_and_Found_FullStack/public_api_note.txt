@@ -1,0 +1,1 @@
+This file is informational. Frontend pages are in this folder's public/ directory.

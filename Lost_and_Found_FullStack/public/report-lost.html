@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Report a Lost Item | Lost and Found Portal</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head><body><header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html"><span class="brand-icon">L</span><span>Lost &amp; Found Portal<small>Campus community</small></span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">☰</button>
+<nav id="mainNav"><a href="index.html">Home</a><a href="report-lost.html">Report Lost</a><a href="report-found.html">Report Found</a><a href="browse.html">Browse Items</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="login.html">Login</a><a class="nav-register" href="register.html">Register</a></nav>
+</div></header><main class="container page-main"><div class="page-heading"><p class="eyebrow">Share the details</p><h1>Report a Lost Item</h1><p>Please provide clear information so the item can be identified.</p></div>
+<section class="form-card"><form id="itemForm" data-status="Lost" class="form-grid">
+<label for="itemName">Item name *</label><input id="itemName" name="itemName" type="text" placeholder="e.g. Blue water bottle" required>
+<label for="category">Category *</label><select id="category" name="category" required><option value="">Select a category</option><option>Wallet</option><option>Phone</option><option>ID Card</option><option>Bag</option><option>Keys</option><option>Books</option><option>Accessories</option><option>Other</option></select>
+<label for="description">Description *</label><textarea id="description" name="description" rows="4" placeholder="Colour, brand, special marks or other identifying details" required></textarea>
+<label for="location">Last seen at *</label><input id="location" name="location" type="text" placeholder="e.g. College library" required>
+<label for="itemDate">Date *</label><input id="itemDate" name="itemDate" type="date" required>
+<label for="photo">Photo (optional)</label><input id="photo" name="photo" type="file" accept="image/*">
+<label for="reporterName">Your name *</label><input id="reporterName" name="reporterName" type="text" placeholder="Enter your name" required>
+<label for="phone">Contact number *</label><input id="phone" name="phone" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10 digit mobile number" required>
+<div class="form-note">Your contact details will be shown with the report in this frontend demo. Avoid entering sensitive personal information.</div>
+<button class="btn btn-primary form-submit" type="submit">Submit lost item report</button><p id="formMessage" class="form-message" aria-live="polite"></p>
+</form></section></main><footer><div class="container footer-inner"><p>© 2026 Lost and Found Portal</p><p>Helping our campus community reconnect with their belongings.</p></div></footer></body></html>

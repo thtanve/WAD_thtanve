@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost and Found Portal | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><span class="brand-icon">L</span><span>Lost &amp; Found Portal<small>Campus community</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="index.html">Home</a><a href="report-lost.html">Report Lost</a><a href="report-found.html">Report Found</a><a href="browse.html">Browse Items</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="login.html">Login</a><a class="nav-register" href="register.html">Register</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">A little help goes a long way</p>
+      <h1>Lost something?<br><span>Found something?</span></h1>
+      <p class="hero-text">A simple place for students and staff to report missing belongings, share found items and help reunite people with what matters to them.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="report-lost.html">I lost something</a><a class="btn btn-outline" href="report-found.html">I found something</a></div>
+    </div>
+  </section>
+  <section class="container section">
+    <div class="section-heading"><div><p class="eyebrow">Get started</p><h2>How can we help?</h2></div><a class="text-link" href="about.html">Learn how it works →</a></div>
+    <div class="feature-grid">
+      <article class="feature-card"><div class="feature-icon">⌕</div><h3>Search items</h3><p>Browse reported lost and found belongings and check whether someone has found your item.</p><a href="browse.html" class="text-link">Browse items →</a></article>
+      <article class="feature-card"><div class="feature-icon">＋</div><h3>Report an item</h3><p>Add details about an item you lost or found so others can identify it.</p><a href="report-lost.html" class="text-link">Create a report →</a></article>
+      <article class="feature-card"><div class="feature-icon">♡</div><h3>Help someone</h3><p>Check the item details and use the provided contact information responsibly.</p><a href="about.html" class="text-link">Safety tips →</a></article>
+    </div>
+  </section>
+  <section class="section latest-section">
+    <div class="container">
+      <div class="section-heading"><div><p class="eyebrow">Recently reported</p><h2>Latest items</h2></div><a class="text-link" href="browse.html">View all items →</a></div>
+      <div id="latestItems" class="item-grid"></div>
+    </div>
+  </section>
+  <section class="container notice"><div><h2>Every item has a way home.</h2><p>Report clearly, share only necessary information and arrange safe collection on campus.</p></div><a class="btn btn-primary" href="register.html">Join the portal</a></section>
+</main>
+<footer><div class="container footer-inner"><p>© 2026 Lost and Found Portal</p><p>Helping our campus community reconnect with their belongings.</p></div></footer>
+</body>
+</html>
